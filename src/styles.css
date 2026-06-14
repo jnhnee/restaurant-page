@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./imgs/background.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+header {
+    background-color: rgba(90, 88, 92, 0.3);
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav button {
+    padding: 4px 10px;
+    border-width: 1px 1px 0px 1px;
+    font-size: 18px;
+    border-radius: 5px 5px 0px 0px;
+    height: 45px;
+    width: 98px;
+    background-color: rgba(10, 10, 10, 0.9);
+    color: rgb(172, 181, 189);
+}
+
+#content {
+    width: 700px;
+    background-color: rgba(10, 10, 10, 0.9);
+    margin: 0 auto;
+    color: rgb(245, 230, 230);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 30px 80px 30px;
+}
+
+/* Home Module */
+#title {
+    color: rgb(115, 168, 204);
+}
+
+#description {
+    width: 510px;
+}
+
+#hoursSection > ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
