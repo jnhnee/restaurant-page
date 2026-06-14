@@ -4,6 +4,27 @@
     box-sizing: border-box;
 }
 
+nav {
+    display: flex;
+    justify-content: space-around;
+    width: 220px;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(40, 43, 42);
+    gap: 12px;
+    border-radius: 12px;
+}
+
+nav > button {
+    background-color: rgb(180, 171, 171);
+    padding: 6px 18px;
+    border-radius: 12px;
+}
+
+nav > button > a {
+    text-decoration: none;
+}
+
 #content {
     background-color: rgb(29, 27, 27);
     color: rgb(203, 202, 211);
@@ -12,6 +33,7 @@
     justify-content: center;
     align-items: center;
     gap: 20px;
+    
 }
 
 #banner {
@@ -38,13 +60,21 @@
     color: rgb(203, 202, 211);
     display: grid;
     gap: 20px;
-    grid-template-columns: repeat(3, 300px);
-
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    margin: 20px;
 }
 
 #foods > div > img {
     display: block;
-    width: 300px;
-    height: 300px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+#foods > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
 }
 
