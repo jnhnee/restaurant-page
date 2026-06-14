@@ -16,13 +16,14 @@ nav {
 }
 
 nav > button {
-    background-color: rgb(180, 171, 171);
+    background-color: rgb(75, 63, 63);
     padding: 6px 18px;
     border-radius: 12px;
 }
 
 nav > button > a {
     text-decoration: none;
+    color: rgb(133, 154, 173);
 }
 
 #content {
