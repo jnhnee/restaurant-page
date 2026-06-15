@@ -62,3 +62,11 @@ nav button {
     align-items: center;
 }
 
+/* Menu Module */
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
