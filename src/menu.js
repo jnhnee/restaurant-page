@@ -15,6 +15,7 @@ import wingsImg from "./imgs/wingsImg.avif";
 
 function createMenuItem(name, description, imageSrc) {
     const container = document.createElement("div");
+    container.classList.add("item-container");
     container.classList.add("menu-item");
 
     const itemTitle = document.createElement("h2");
@@ -26,6 +27,7 @@ function createMenuItem(name, description, imageSrc) {
     const img = document.createElement("img");
     img.src = imageSrc;
     img.alt = name;
+    img.classList.add("menu-imgs");
 
     container.append(itemTitle, desc, img);
 

@@ -46,11 +46,12 @@ nav button {
     padding: 30px 30px 80px 30px;
 }
 
-/* Home Module */
-#title {
+h1 {
     color: rgb(115, 168, 204);
+
 }
 
+/* Home Module */
 #description {
     width: 510px;
 }
@@ -69,4 +70,37 @@ nav button {
     flex-direction: column;
     gap: 10px;
     padding: 20px;
+}
+
+.menu-imgs {
+    width: 380px;
+    height: auto;
+}
+
+.item-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item-container > p {
+    width: 380px;
+    margin: 7px 0px;
+}
+
+.item-container > h2 {
+    color: rgb(106, 156, 106);
+}
+
+/* Contact Module */
+
+#contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact-container > p {
+    font-size: 28px;
+    margin: 15px;
 }
