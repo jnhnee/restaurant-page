@@ -112,3 +112,14 @@ h1 {
     font-size: 28px;
     margin: 15px;
 }
+
+/* footer */
+footer {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    width: min(700px, 95%);;
+    background-color: rgba(10, 10, 10, 0.9);
+    margin: 10px auto;
+
+}
